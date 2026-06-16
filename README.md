@@ -38,7 +38,7 @@
 
 ---
 
-## 📸 Overview
+##  Overview
 
 Gadfly is a desktop-based security scanning tool designed for developers, QA engineers, and security professionals. It performs automated black-box checks against web applications and highlights potential security concerns that require further investigation.
 
